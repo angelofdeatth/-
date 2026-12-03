@@ -1,5 +1,3 @@
-# Тренировочная версия модуля 2 на реальных данных заказчика, без базы данных.
-# Когда база будет готова, заменим только тело load_catalog() на запрос к PostgreSQL.
 import tkinter as tk
 from datetime import date, timedelta
 from decimal import Decimal
